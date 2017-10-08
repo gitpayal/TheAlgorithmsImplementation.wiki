@@ -28,9 +28,7 @@ public class HashMapDS {
        ds.insert(3);
        ds.insert(4);
        ds.insert(5);
-    //   for (int i =0;i<ds.
-    //   System.out.println("ds"+ds);
-    
+   
     System.out.println("search is"+ds.search(45));
     ds.delete(4);
     
