@@ -36,7 +36,7 @@ public class HashMapDS {
     
     }
     public void insert(int x){
-        //int key = 1;
+        
          if (hash.get(x) != null)
           return;
            hash.put(key,x);
